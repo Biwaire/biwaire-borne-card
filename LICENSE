@@ -1,22 +1,45 @@
-LICENCE D'UTILISATION PERSONNELLE — Biwaire Borne Card
-Copyright (c) 2026 Biwaire. Tous droits réservés, sauf ce qui est expressément autorisé ci-dessous.
+Biwaire Borne Card — Licence d'utilisation personnelle
+Copyright (c) 2026 Biwaire. Tous droits réservés.
 
-CE QUE TU PEUX FAIRE
-1. Installer et utiliser la carte dans ton propre Home Assistant, à titre personnel.
-2. La modifier pour ton propre usage (adapter les entités, le style, le code).
+Biwaire Borne Card (la « Carte ») n'est pas distribuée sous licence libre ou open source.
 
-CE QUE TU NE PEUX PAS FAIRE
-1. Republier, redistribuer ou partager la carte, en entier ou en partie, modifiée ou non : dépôt public ou privé, fork republié, archive, forum, groupe, réseau social, magasin d'extensions ou tout autre moyen. Pour la faire connaître, renvoie vers le dépôt officiel.
-2. La vendre, la louer, ou l'inclure dans un produit ou un service payant.
-3. Retirer le nom de l'auteur ou présenter la carte comme étant ton œuvre.
-4. Utiliser le code ou les images pour créer une carte ou un produit concurrent.
+1. Ce que tu peux faire, gratuitement
+   - télécharger la Carte depuis les liens officiels publiés par l'auteur ;
+   - l'installer et l'utiliser dans ton propre Home Assistant, pour ton usage
+     personnel et domestique ;
+   - l'installer sur plusieurs installations qui t'appartiennent ;
+   - la modifier pour ton propre usage (entités, style, code), sans jamais
+     partager ces modifications.
 
-Toute autre utilisation nécessite l'accord écrit préalable de l'auteur.
+2. Ce qui est interdit sans l'accord écrit préalable de l'auteur
+   - copier, redistribuer, publier, héberger ou revendre la Carte ou une partie
+     de celle-ci, modifiée ou non (fichiers, archives, code, images, textes) :
+     dépôt public ou privé, fork republié, forum, groupe, réseau social,
+     magasin d'extensions ou tout autre moyen. Pour la faire connaître, renvoie
+     vers le dépôt officiel ;
+   - réutiliser tout ou partie de son code, de son interface, de ses textes ou
+     de ses images dans un autre projet ;
+   - l'utiliser à titre commercial : l'intégrer à un produit ou un service, la
+     proposer à des clients ou à des tiers, contre rémunération ou non ;
+   - retirer ou modifier le nom de l'auteur et les mentions de licence.
 
-ASSISTANCE
-Le support est donné uniquement pour la version officielle, non modifiée, de ce dépôt.
+3. Aucune affiliation
+   La Carte est un projet indépendant, non affilié à un fabricant de borne ou
+   de batterie. Les noms et marques cités appartiennent à leurs propriétaires.
 
-GARANTIE
-Ce projet est fourni « tel quel », sans garantie d'aucune sorte. L'auteur n'est pas responsable des dommages liés à son utilisation, y compris sur ta borne, ta batterie ou ton installation électrique.
+4. Assistance
+   Le support est donné uniquement pour la version officielle, non modifiée,
+   de ce dépôt.
 
-Les marques et logos appartiennent à leurs propriétaires et ne sont pas couverts par cette licence.
+5. Aucune garantie
+   La Carte est fournie « en l'état », sans garantie d'aucune sorte. L'auteur
+   n'est pas responsable des dommages résultant de son utilisation, y compris
+   sur ta borne, ta batterie ou ton installation électrique. Tu restes
+   responsable de ton installation.
+
+6. Fin de licence
+   Toute violation de ces conditions met fin à tes droits d'utilisation.
+
+7. Contact
+   Pour toute autorisation particulière (partage, usage professionnel,
+   intégration), contacte l'auteur via la page du projet.
