@@ -1,29 +1,45 @@
-Licence : Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)
-License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Biwaire Borne Card — Licence d'utilisation personnelle
+Copyright (c) 2026 Biwaire. Tous droits réservés.
 
-Copyright (c) 2026 Biwaire
+Biwaire Borne Card (la « Carte ») n'est pas distribuée sous licence libre ou open source.
 
-Ce projet (code, images, textes et documentation) est mis à disposition selon les termes de la licence
-Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International.
+1. Ce que tu peux faire, gratuitement
+   - télécharger la Carte depuis les liens officiels publiés par l'auteur ;
+   - l'installer et l'utiliser dans ton propre Home Assistant, pour ton usage
+     personnel et domestique ;
+   - l'installer sur plusieurs installations qui t'appartiennent ;
+   - la modifier pour ton propre usage (entités, style, code), sans jamais
+     partager ces modifications.
 
-This project (code, images, text and documentation) is licensed under the Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International License.
+2. Ce qui est interdit sans l'accord écrit préalable de l'auteur
+   - copier, redistribuer, publier, héberger ou revendre la Carte ou une partie
+     de celle-ci, modifiée ou non (fichiers, archives, code, images, textes) :
+     dépôt public ou privé, fork republié, forum, groupe, réseau social,
+     magasin d'extensions ou tout autre moyen. Pour la faire connaître, renvoie
+     vers le dépôt officiel ;
+   - réutiliser tout ou partie de son code, de son interface, de ses textes ou
+     de ses images dans un autre projet ;
+   - l'utiliser à titre commercial : l'intégrer à un produit ou un service, la
+     proposer à des clients ou à des tiers, contre rémunération ou non ;
+   - retirer ou modifier le nom de l'auteur et les mentions de licence.
 
-Texte officiel complet / Full legal code :
-  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.fr  (français)
-  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode     (English)
+3. Aucune affiliation
+   La Carte est un projet indépendant, non affilié à un fabricant de borne ou
+   de batterie. Les noms et marques cités appartiennent à leurs propriétaires.
 
-Résumé / Summary : https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
+4. Assistance
+   Le support est donné uniquement pour la version officielle, non modifiée,
+   de ce dépôt.
 
-En résumé, vous pouvez :
-  - Partager : copier et redistribuer ce projet, sur tout support et dans tout format ;
-  - Adapter : le modifier, le transformer et créer à partir de lui ;
-selon les conditions suivantes :
-  - Attribution : citer Biwaire, donner un lien vers le projet d'origine et vers cette licence,
-    et indiquer clairement les modifications effectuées ;
-  - Pas d'Utilisation Commerciale : pas de vente, pas de produit ou service payant, pas d'usage publicitaire ;
-  - Partage dans les Mêmes Conditions : toute version modifiée doit être partagée sous cette même licence.
+5. Aucune garantie
+   La Carte est fournie « en l'état », sans garantie d'aucune sorte. L'auteur
+   n'est pas responsable des dommages résultant de son utilisation, y compris
+   sur ta borne, ta batterie ou ton installation électrique. Tu restes
+   responsable de ton installation.
 
-Les marques et logos appartiennent à leurs propriétaires et ne sont pas couverts par cette licence.
+6. Fin de licence
+   Toute violation de ces conditions met fin à tes droits d'utilisation.
 
-Ce projet est fourni « tel quel », sans aucune garantie.
+7. Contact
+   Pour toute autorisation particulière (partage, usage professionnel,
+   intégration), contacte l'auteur via la page du projet.

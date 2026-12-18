@@ -36,9 +36,33 @@ car1:
 
 Le bouton de démarrage demande une confirmation. La carte affiche et commande : la recharge intelligente elle-même reste gérée par ta borne ou tes automatisations.
 
+## 📅 Planning de recharge (package)
+
+La carte affiche et règle le planning, mais ce sont des **automatisations** qui lancent vraiment la charge. Le fichier [`packages/biwaire_borne_planning.yaml`](packages/biwaire_borne_planning.yaml) les crée pour toi.
+
+**Ce que le package ajoute**
+- 1 interrupteur : `input_boolean.borne_planning`
+- 4 heures : début et fin de 2 créneaux (`input_datetime.borne_planning_*`)
+- 2 automatisations : début de charge et fin de charge
+
+**Installation**
+1. Copie `biwaire_borne_planning.yaml` dans `/config/packages/`.
+2. Vérifie dans `configuration.yaml` :
+   ```yaml
+   homeassistant:
+     packages: !include_dir_named packages
+   ```
+3. Ouvre le fichier et remplace `switch.xxx_demarrer_la_recharge` et `select.xxx_mode_de_controle` par les entités de ta borne (le `select` est facultatif).
+4. Redémarre Home Assistant.
+5. Dans la carte, section **Planning**, choisis `input_boolean.borne_planning` et les 4 heures.
+
+> 💡 Les options `manual` et `smart` dépendent de ta borne. Adapte-les au texte exact de ton `select`, ou supprime ces blocs si ta borne n'a qu'un interrupteur.
+
+Sans ce package, la carte fonctionne quand même (intensité, démarrage, arrêt, page Énergie) ; seul le planning n'a alors aucun effet.
+
 ## Licence
 
-[CC BY-NC-SA 4.0](LICENSE) : partage et modification autorisés, sans usage commercial, en citant l'auteur et sous la même licence.
+[Licence d'utilisation personnelle](LICENSE) : tu peux installer la carte et la modifier pour ton propre usage. Elle ne peut pas être republiée ni redistribuée, modifiée ou non, ni vendue. Pour la partager, renvoie vers ce dépôt.
 
 ## Assistance
 
