@@ -1,0 +1,92 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Biwaire Borne Card — package « Planning »
+#  Crée les entrées du planning de la carte + les 2 automatisations qui lancent
+#  et arrêtent la charge forcée aux heures choisies.
+#
+#  1) Remplace les 3 entités « XXX » ci-dessous par celles de TA borne
+#     (Ctrl+H dans l'éditeur : chercher / remplacer) :
+#        switch.xxx_demarrer_la_recharge   -> l'interrupteur qui lance la charge
+#        select.xxx_mode_de_controle       -> le choix du mode (facultatif, voir plus bas)
+#  2) Place ce fichier dans /config/packages/ et vérifie que configuration.yaml contient :
+#        homeassistant:
+#          packages: !include_dir_named packages
+#  3) Redémarre Home Assistant, puis renseigne dans la carte (section « Planning ») :
+#        toggle   -> input_boolean.borne_planning
+#        créneau 1 -> input_datetime.borne_planning_debut_1 / borne_planning_fin_1
+#        créneau 2 -> input_datetime.borne_planning_debut_2 / borne_planning_fin_2
+# ─────────────────────────────────────────────────────────────────────────────
+
+input_boolean:
+  borne_planning:
+    name: Borne - Planning de recharge
+    icon: mdi:calendar-clock
+
+input_datetime:
+  borne_planning_debut_1:
+    name: Borne - Créneau 1 début
+    has_date: false
+    has_time: true
+  borne_planning_fin_1:
+    name: Borne - Créneau 1 fin
+    has_date: false
+    has_time: true
+  borne_planning_debut_2:
+    name: Borne - Créneau 2 début
+    has_date: false
+    has_time: true
+  borne_planning_fin_2:
+    name: Borne - Créneau 2 fin
+    has_date: false
+    has_time: true
+
+automation:
+  # ▶️ Début de créneau : la charge démarre
+  - id: borne_planning_debut
+    alias: "Borne - Planning début de charge"
+    mode: single
+    triggers:
+      - trigger: time
+        at:
+          - input_datetime.borne_planning_debut_1
+          - input_datetime.borne_planning_debut_2
+    conditions:
+      - condition: state
+        entity_id: input_boolean.borne_planning
+        state: "on"
+    actions:
+      # Facultatif : si ta borne a un mode « manuel » à activer pour forcer la charge.
+      # Adapte l'option ("manual") au texte exact de ton select, ou supprime ce bloc.
+      - action: select.select_option
+        continue_on_error: true
+        target:
+          entity_id: select.xxx_mode_de_controle
+        data:
+          option: "manual"
+      - action: switch.turn_on
+        target:
+          entity_id: switch.xxx_demarrer_la_recharge
+
+  # ⏹ Fin de créneau : la charge s'arrête
+  - id: borne_planning_fin
+    alias: "Borne - Planning fin de charge"
+    mode: single
+    triggers:
+      - trigger: time
+        at:
+          - input_datetime.borne_planning_fin_1
+          - input_datetime.borne_planning_fin_2
+    conditions:
+      - condition: state
+        entity_id: input_boolean.borne_planning
+        state: "on"
+    actions:
+      - action: switch.turn_off
+        target:
+          entity_id: switch.xxx_demarrer_la_recharge
+      # Facultatif : retour au mode intelligent (adapte "smart" ou supprime ce bloc)
+      - action: select.select_option
+        continue_on_error: true
+        target:
+          entity_id: select.xxx_mode_de_controle
+        data:
+          option: "smart"
