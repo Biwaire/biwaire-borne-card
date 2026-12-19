@@ -67,3 +67,7 @@ Sans ce package, la carte fonctionne quand même (intensité, démarrage, arrêt
 ## Assistance
 
 Le support est donné uniquement pour la version officielle, non modifiée, de ce dépôt.
+
+## 💬 Communauté
+
+Une question, une idée, besoin d'aide ? Rejoins le groupe Facebook **Cartes Home Assistant et entraide Biwaire & Tazzdel** : https://www.facebook.com/share/g/1CZotd3ZxV/
